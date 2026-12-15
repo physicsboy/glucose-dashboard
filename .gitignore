@@ -1,0 +1,6 @@
+.env
+backend/glucose-history.json
+backend/insulin-history.json
+frontend/dist
+.DS_Store
+node_modules/
